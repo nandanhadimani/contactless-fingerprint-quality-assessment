@@ -3,9 +3,4 @@ opencv-python-headless==4.10.0.84
 numpy==2.2.6
 pandas==2.3.2
 Pillow==11.3.0
-matplotlib==3.10.6streamlit==1.48.1
-opencv-python-headless==4.10.0.84
-numpy==2.2.6
-pandas==2.3.2
-Pillow==11.3.0
 matplotlib==3.10.6
