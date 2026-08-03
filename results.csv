@@ -1,0 +1,9 @@
+Category,Image,Blur Score,Brightness,Glare %,Finger Coverage,Ridge Score,Composite Score,Passed
+blurry,blur1.png,38.25,161.84,2.28,50.48,59.29,100,True
+blurry,blur2.png,68.34,156.02,1.77,51.66,59.46,100,True
+dark,dark1.png,612.25,42.21,1.52,2.53,53.5,65,False
+dark,dark2.png,401.32,39.61,1.3,1.97,56.11,65,False
+glare,glare1.png,425.67,175.74,2.64,65.35,70.33,100,True
+glare,glare2.png,349.73,179.79,2.74,68.89,71.05,100,True
+good,good_01.png,242.15,166.89,5.27,48.41,75.41,85,True
+good,good_02.png,191.47,157.39,0.88,53.34,62.33,100,True
